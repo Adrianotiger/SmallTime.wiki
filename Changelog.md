@@ -7,4 +7,4 @@
 
 ### V 0.9.016c
 - Hab angefangen die Dateien mit XML einzulesen und das Format so ähnlich wie Möglich am Original-Format behalten (Programmieraufwand geringer)
-- Users.txt ist jetzt Users.xml, siehe XML Dateien
+- Users.txt ist jetzt Users.xml, siehe [XML Formate](https://github.com/Adrianotiger/SmallTime/wiki/XML-Formate)
