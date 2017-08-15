@@ -4,6 +4,7 @@
 
 ### V 0.9.016b
 - Rapporte wurden mit dezimale Zeiten ausgedruckt. Ist üblich, doch bei 5-10 Mitarbeiter, mögen die meisten die Uhrzeit sehen und nicht umrechnen
+- Neu, kann unter Einstellungen gewählt werden, ob die Zeiten Dezimal oder im Zeit-Format dargestellt werden sollen.
 
 ### V 0.9.016c
 - Hab angefangen die Dateien mit XML einzulesen und das Format so ähnlich wie Möglich am Original-Format behalten (Programmieraufwand geringer)
