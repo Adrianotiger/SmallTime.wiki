@@ -9,3 +9,8 @@
 ### V 0.9.016c
 - Hab angefangen die Dateien mit XML einzulesen und das Format so ähnlich wie Möglich am Original-Format behalten (Programmieraufwand geringer)
 - Users.txt ist jetzt Users.xml, siehe [XML Formate](https://github.com/Adrianotiger/SmallTime/wiki/XML-Formate)
+
+### V 0.9.016d
+- users, group und settings sind jetzt als XML Dateien gespeichert. Neue Elemente können somit einfacher gespeichert werden.
+- Falls Benutzer 2 und 3 Administratoren waren und Benutzer 3 gelöscht worden ist, ist Benutzer 4 automatisch Administrator geworden. Neu bekommt jeder Benutzer eine Eindeutige Nummer, somit bleibt ein Benutzer in seiner Gruppe wenn ein anderen Mitarbeiter gelöscht wird
+- Zeit kann in Rapporte auch als Zeit-Format dargestellt werden (z.B. 15:45 anstatt 15.75)
